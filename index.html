@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hecate — Privacy Policy</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+    line-height: 1.6;
+    color: #201e1d;
+    background: #fefcf9;
+  }
+  h1 { font-size: 1.8rem; margin-bottom: 0.2em; }
+  .updated { color: #6b6258; font-size: 0.9rem; margin-bottom: 2.5em; }
+  h2 { font-size: 1.2rem; margin-top: 2.2em; border-bottom: 1px solid #e5ddd0; padding-bottom: 0.3em; }
+  p, li { color: #3a352e; }
+  ul { padding-left: 1.3em; }
+  code {
+    background: #f0e9dc;
+    padding: 0.1em 0.4em;
+    border-radius: 4px;
+    font-size: 0.9em;
+  }
+  a { color: #c67139; }
+  .summary {
+    background: #fff3e8;
+    border: 1px solid #f0d3b8;
+    border-radius: 12px;
+    padding: 1.1em 1.4em;
+    margin: 1.5em 0;
+  }
+  footer { margin-top: 3em; color: #8a8072; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy for Hecate</h1>
+<p class="updated">Effective and last updated: August 24, 2026</p>
+
+<div class="summary">
+  <strong>Short version:</strong> Hecate is a bring-your-own-key (BYOK) AI chat app. The developer
+  operates no server and collects nothing. Your conversations and API keys are stored only in
+  your own iCloud account (private database and Keychain). When you use a cloud AI provider, your
+  messages go directly from your device to that provider using your own API key — never through
+  us.
+</div>
+
+<h2>Overview</h2>
+<p>
+  Hecate ("the app") is developed by Sehej Jain. This policy explains what data the app handles,
+  where it lives, and who can see it. Hecate has no backend server, no analytics, and no
+  advertising — this policy is short because there simply isn't much to disclose.
+</p>
+
+<h2>Data We Don't Collect</h2>
+<ul>
+  <li>No account or sign-up is required to use the app.</li>
+  <li>No analytics, crash reporting, or usage tracking of any kind.</li>
+  <li>No advertising and no advertising identifiers.</li>
+  <li>No third-party SDKs that collect data on our behalf.</li>
+  <li>The developer cannot see your conversations, prompts, or API keys under any circumstance —
+  there is no server for this data to pass through.</li>
+</ul>
+
+<h2>What's Stored, and Where</h2>
+<ul>
+  <li>
+    <strong>API keys</strong> are stored exclusively in your device's iCloud Keychain. They sync
+    only between your own devices via your personal Apple ID, using Apple's end-to-end encrypted
+    Keychain sync. They are never transmitted to the developer or to any server the developer
+    operates.
+  </li>
+  <li>
+    <strong>Conversations, messages, and provider configuration</strong> are stored locally and,
+    if you enable iCloud sync, in your own private CloudKit database. This data is encrypted in
+    transit and at rest by Apple's infrastructure and is only ever accessible from your own signed-in
+    devices. The developer has no access to this database.
+  </li>
+  <li>
+    <strong>On-device processing</strong>: when you use Apple Intelligence / on-device models
+    inside Hecate, that processing happens entirely on your device. Nothing is sent anywhere.
+  </li>
+</ul>
+
+<h2>Third-Party AI Providers</h2>
+<p>
+  If you configure a cloud AI provider (for example Anthropic, OpenAI, OpenRouter, Ollama, or a
+  custom endpoint), messages you send in that conversation are transmitted directly from your
+  device to that provider's API, authenticated with the API key you supplied. Hecate does not
+  proxy, log, inspect, or store a copy of this traffic anywhere. That provider's own privacy
+  policy and data handling practices govern what happens to your data once it reaches them — we'd
+  encourage you to review the policy of whichever provider you choose to use.
+</p>
+
+<h2>Children's Privacy</h2>
+<p>
+  Hecate is not directed at children under 13, and the app does not knowingly collect data from
+  anyone, regardless of age, because it does not collect data at all.
+</p>
+
+<h2>Data Deletion</h2>
+<p>
+  Because all app data lives in your own iCloud account and device Keychain, you are always in
+  full control of it. Deleting a conversation, removing a provider key, or deleting the app itself
+  removes that data from your devices and your private CloudKit database. The developer holds no
+  copy to separately delete, because none is ever collected.
+</p>
+
+<h2>Changes to This Policy</h2>
+<p>
+  If this policy changes, the "last updated" date above will change accordingly. Material changes
+  will be reflected here before they take effect.
+</p>
+
+<h2>Contact</h2>
+<p>
+  Questions about this policy can be sent to
+  <a href="mailto:sehejjain@icloud.com">sehejjain@icloud.com</a>.
+</p>
+
+<footer>Hecate — a bring-your-own-key AI chat app.</footer>
+
+</body>
+</html>
